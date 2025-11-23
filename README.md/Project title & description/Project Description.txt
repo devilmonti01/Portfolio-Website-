@@ -1,0 +1,21 @@
+Project Title : Modern Personal Portfolio Website
+
+Project Description :
+
+The Modern Personal Portfolio Website is a clean, responsive, and professional web project designed to showcase an individual’s skills, projects, and contact information. This website is built using HTML and CSS, with optional JavaScript to enhance interactivity.
+The project follows industry-standard development practices using Visual Studio Code, Git, and GitHub. It includes a fully responsive layout, modern typography, reusable design components, and organized folder structure. The website is suitable for students, developers, freelancers, or anyone who wants to display their personal brand online.
+
+Project Features
+ 
+1. Modern & Responsive Design
+Works smoothly on desktop, tablet, and mobile screens
+Clean and professional UI
+Stylish layout using CSS Flexbox/Grid
+
+ 2. Dedicated Website Sections
+
+Home / Hero Section – Your introduction and headline
+About Section – Bio, education, strengths
+Projects Section – Showcase of completed work with images
+Skills Section – Technical and soft skills
+Contact Section – Contact form + email details

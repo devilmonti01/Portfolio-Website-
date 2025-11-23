@@ -1,0 +1,14 @@
+Development Process – Modern Portfolio Website
+
+This document explains how the Modern Portfolio Website was built step-by-step following professional development practices.
+
+
+# Step 1: Project Planning
+- Selected the “Portfolio Website” option from the assignment.
+- Planned necessary pages and sections: Home, About, Projects, Skills, Contact.
+- Designed a simple layout structure using HTML semantic tags.
+
+
+
+# Step 2: Project Setup
+A clean file structure was created

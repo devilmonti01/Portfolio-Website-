@@ -1,0 +1,33 @@
+ Project Overview – Modern Portfolio Website
+
+#Introduction
+The Modern Portfolio Website is a clean, responsive, and professional web project designed to showcase a user's personal information, skills, projects, and contact details. The aim of this project is to create a personal brand identity through a well-structured website that reflects modern UI/UX standards.
+
+This project was developed using Visual Studio Code, managed using Git, and hosted on GitHub as part of a practical assignment to demonstrate knowledge of modern software development tools and workflows.
+
+
+
+#Objectives
+- Create a functional and visually appealing personal portfolio.
+- Use standard web technologies (HTML, CSS, optional JS).
+- Follow best practices in coding, file organization, and documentation.
+- Implement version control using Git and push to GitHub.
+- Prepare clear and well-structured project documentation.
+
+
+# Project Features
+- Fully responsive layout (mobile/tablet/desktop)
+- Separate sections: Home, About, Skills, Projects, Contact
+- External CSS for styling
+- Organized file structure
+- Screenshots included in README
+- GitHub repository with meaningful commits
+- Documentation inside /docs folder
+
+
+
+# Technologies Used
+- *HTML*
+- *CSS*
+- *Visual Studio Code*
+- *Git & GitHub*

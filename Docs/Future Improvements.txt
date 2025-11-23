@@ -1,0 +1,31 @@
+Future Improvements – Modern Portfolio Website
+
+Below are the enhancements that can be added in future versions to improve functionality and user experience.
+
+
+# 1. Add a Blog Section
+A dedicated blog can allow posting articles, updates, and learning summaries.
+
+# 2. Dark Mode Support
+Implement a theme switcher so users can choose between light and dark mode.
+
+# 3. Backend Contact Form
+Right now the contact form is static.
+Future improvement:
+- Use PHP, Node.js, or Firebase to send messages directly to email.
+
+# 4. Add More Animations
+- Smooth scroll animations
+- Section fade-ins
+- Hover micro-interactions
+
+
+
+---
+
+## 5. Add Projects Page With Filters
+A dedicated projects page with:
+- Categories  
+- Filters  
+- Project modal previews  
+

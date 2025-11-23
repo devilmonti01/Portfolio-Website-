@@ -1,0 +1,102 @@
+
+* * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(125deg, #FFDEE9 0%, #B5FFFC 100%);
+  /* This gives a soft pastel gradient from pink to teal */
+  color: #333;
+}
+
+/* Header */
+header {
+  background: linear-gradient(90deg, #09A69B 0%, #61A0FF 100%);
+  /* Aqua to blue gradient for a fresh look */
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+/* Navigation Styles */
+nav ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  justify-content: center;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #111;
+  font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #5680e9, #5ae2fa, #84ceeb);
+  /* Blue gradient with aqua pop */
+  color: rgb(9, 86, 111);
+}
+
+.hero h1 {
+  font-size: 3rem;
+}
+
+.hero p {
+  margin-top: 10px;
+  font-size: 1.2rem;
+}
+
+/* Projects Section */
+.projects {
+  padding: 60px 20px;
+}
+
+.projects h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.project-card {
+  background: linear-gradient(120deg, #09A69B 80%, #68FFD8 100%);
+  /* Creative green-aqua gradient */
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.project-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+  background: linear-gradient(90deg, #111 70%, #09A69B 100%);
+  /* From black to aqua for a modern effect */
+  color: rgb(9, 99, 102);
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+}
